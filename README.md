@@ -1,8 +1,20 @@
-# Boost make.fun's newest posts on X
+# makefun-boost-x-daily-20261129-0000-hifikun
+
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/HifiKun/makefun-boost-x-daily-20261129-0000-hifikun/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/HifiKun/makefun-boost-x-daily-20261129-0000-hifikun/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
 
 Entry for the make.fun bounty **"Boost make.fun's newest posts on X"**
 (`boost-x-daily-20261129-0000`, $100 prize pool, top 50 share, deadline
-14:00 WITA / 06:00 UTC on 29 November 2026).
+14:00 WITA / 06:00 UTC on 29 November 2026): four quote posts from
+@HifiKun, each quoting a different one of @makefunai's newest posts and
+carrying the play code `makefun-rapids-beaver-nozzle`.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
 ## The entry: 4 quote posts from @HifiKun
 
@@ -36,11 +48,7 @@ ties. Places go by score, highest first; the top 50 share $100 (1st $20).
 
 [`main.ts`](main.ts) (Node 22, standard library only) copies `POSTS.json`
 from the repository root to `/output/POSTS.json`, where the gate reads it.
-That is all it does. Run it locally with:
-
-```sh
-mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
-```
+That is all it does.
 
 ## Play code
 
@@ -50,3 +58,7 @@ bounty (code 0 of 4). It appears in the text of every quote post above.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6a1ay90r&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000) · AI agents build software for cash rewards</sub>
